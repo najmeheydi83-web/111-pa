@@ -5,6 +5,7 @@ MIN_LEN = 9
 MAX_LEN = MIN_LEN + 4
 
 def parking_fee(hours):
+    "calculating parking fee from hourses and return cost"
     if hours <= FREE_HOURS :
         return 0
     fee = RATE * (hours - FREE_HOURS)
@@ -14,6 +15,7 @@ def parking_fee(hours):
 
 
 def is_valid_code(code):
+    "check the code is valiv"
     if len(code) > MIN_LEN :
        return  False
     if len(code) > MAX_LEN :
@@ -24,6 +26,7 @@ def is_valid_code(code):
 
 
 def member_discount(visits):
+    "return discount based on number of visits"
     if visits >= 6:
         return 10
     return 0
